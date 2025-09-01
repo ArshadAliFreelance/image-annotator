@@ -1,0 +1,5 @@
+{
+  "name": "Image Annotator",
+  "description": "An app to automatically detect objects and edit bounding box annotations for image files using the Gemini API.",
+  "requestFramePermissions": []
+}
